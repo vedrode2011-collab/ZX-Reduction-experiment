@@ -23,7 +23,7 @@ Each is compared with the unreduced **baseline** circuit.
 
 ## Run dates and calibration
 
-Hardware jobs were run on: **[ADD DATES]**
+Hardware jobs were run in December 2026.
 
 IBM devices are recalibrated regularly, so running this code later may give different results. The `FakeKingston` snapshot can also differ between package versions. The hardware runs did not fix a transpiler seed, so qubit layout and routing may differ too.
 
@@ -38,9 +38,9 @@ Most hardware points come from a single run. The 10-qubit adder was run several 
    ```
 
 2. Open the notebook for the circuit family you want.
-3. Choose `REAL_MODE`:
+3. Choose `REAL_MODE` (the notebooks are shared with it set to `"off"` and no job IDs):
    - `"off"`: noise model only, no IBM account needed
-   - `"restore"`: load saved hardware jobs (needs access to the account that ran them)
+   - `"restore"`: load jobs you have submitted yourself
    - `"submit"`: send new jobs to IBM (uses your IBM time)
 4. Run all cells.
 
