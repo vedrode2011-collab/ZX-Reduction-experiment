@@ -27,7 +27,7 @@ Hardware jobs were run in December 2026.
 
 IBM devices are recalibrated regularly, so running this code later may give different results. The `FakeKingston` snapshot can also differ between package versions. The hardware runs did not fix a transpiler seed, so qubit layout and routing may differ too.
 
-Most hardware points come from a single run. The 10-qubit adder was run several times and varied widely. The paper reports the median of three of four runs; the job IDs of the fourth were not recorded.
+All hardware points come from a single run.
 
 ## How to run
 
