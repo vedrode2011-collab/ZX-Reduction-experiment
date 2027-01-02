@@ -48,10 +48,10 @@ All hardware points come from a single run.
 
 ## Versions used
 
-- PyZX: **[ADD VERSION]**
-- Qiskit: **[ADD VERSION]**
-- qiskit-ibm-runtime: **[ADD VERSION]**
-- qiskit-aer: **[ADD VERSION]**
+- PyZX: **0.10.10**
+- Qiskit: **2.6.3**
+- qiskit-ibm-runtime: **0.53.0**
+- qiskit-aer: **0.18.4**
 
 ## Note on `teleport_reduce`
 
